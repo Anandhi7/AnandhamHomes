@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "image": "house14.png",
+    "name": "Blissful Cottage",
+    "description": "A cozy cottage filled with warmth, joy, and relaxing moments."
+  },
+  {
+    "id": 2,
+    "image": "house3.jpg",
+    "name": "Golden Horizon",
+    "description": "A modern home offering new beginnings and a hopeful lifestyle."
+  },
+  {
+    "id": 3,
+    "image": "house4.jpg",
+    "name": "Tranquil Nest",
+    "description": "A calm and comfortable place designed for peaceful living."
+  },
+  {
+    "id": 4,
+    "image": "house5.jpg",
+    "name": "Eternal Heights",
+    "description": "A premium residence that reflects elegance, strength, and lasting beauty."
+  },
+  {
+    "id": 5,
+    "image": "house6.jpg",
+    "name": "Bloom Residence",
+    "description": "A lovely home where life, happiness, and positive energy grow."
+  },
+  {
+    "id": 6,
+    "image": "house7.jpg",
+    "name": "Fortune Haven",
+    "description": "A welcoming house that symbolizes comfort, luck, and prosperity."
+  },
+  {
+    "id": 7,
+    "image": "hou1.png",
+    "name": "Serene Villa",
+    "description": "A stylish villa providing a quiet and refreshing living experience."
+  },
+  {
+    "id": 8,
+    "image": "house16.png",
+    "name": "Sunrise Manor",
+    "description": "A charming residence that brings fresh starts and positive vibes."
+  },
+  {
+    "id": 9,
+    "image": "hh2.png",
+    "name": "Grace Haven",
+    "description": "A beautiful home combining elegance, comfort, and simplicity."
+  },
+  {
+    "id": 10,
+    "image": "house11.jpg",
+    "name": "Evergreen Home",
+    "description": "A lasting and refreshing home surrounded by comfort and harmony."
+  },
+  {
+    "id": 11,
+    "image": "house11.jpg",
+    "name": "Celestial Villa",
+    "description": "A luxurious villa inspired by beauty, peace, and heavenly comfort."
+  },
+  {
+    "id": 12,
+    "image": "house12.jpg",
+    "name": "Peaceful Horizons",
+    "description": "A relaxing home offering a calm lifestyle with endless possibilities."
+  }
+]

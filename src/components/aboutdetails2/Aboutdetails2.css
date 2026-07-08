@@ -1,0 +1,309 @@
+/* Wishlist */
+
+
+.wishlist-section{
+
+
+    margin:60px auto;
+
+    width:85%;
+
+    background:#fff3e6;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+
+}
+
+
+
+.wishlist-content h2{
+
+
+    color:#e67e22;
+
+    font-size:32px;
+
+
+}
+
+
+
+.wishlist-content p{
+
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+
+
+.wishlist-content button,
+.blog-card button,
+.offer-banner button{
+
+
+    background:#e67e22;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 30px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.wishlist-content button:hover,
+.blog-card button:hover,
+.offer-banner button:hover{
+
+
+    background:#d35400;
+
+
+}
+
+
+
+
+
+
+
+
+/* Blog Section */
+
+
+.blog-section{
+
+
+    padding:60px 8%;
+
+    text-align:center;
+
+
+}
+
+
+
+.blog-section h2{
+
+
+    font-size:38px;
+
+    color:#333;
+
+
+}
+
+
+
+.blog-desc{
+
+
+    color:#777;
+
+    margin-bottom:35px;
+
+
+}
+
+
+
+
+.blog-container{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+
+}
+
+
+
+.blog-card{
+
+
+    background:white;
+
+    padding:30px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.12);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.blog-card:hover{
+
+
+    transform:translateY(-10px);
+
+
+}
+
+
+
+.blog-card h3{
+
+
+    color:#e67e22;
+
+}
+
+
+
+.blog-card p{
+
+
+    color:#666;
+
+    line-height:1.6;
+
+
+}
+
+
+
+
+
+
+
+/* Offer Banner */
+
+
+.offer-banner{
+
+
+    width:85%;
+
+    margin:50px auto;
+
+
+    padding:60px 30px;
+
+
+    text-align:center;
+
+
+    border-radius:25px;
+
+
+    background:
+    linear-gradient(
+    135deg,
+    #e67e22,
+    #f5b041
+    );
+
+
+    color:white;
+
+
+}
+
+
+
+.offer-banner h2{
+
+
+    font-size:40px;
+
+
+}
+
+
+
+.offer-banner p{
+
+
+    font-size:18px;
+
+    margin:20px;
+
+
+}
+
+
+
+.offer-banner button{
+
+
+    background:white;
+
+    color:#e67e22;
+
+
+}
+
+
+
+.offer-banner button:hover{
+
+
+    background:#333;
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:900px){
+
+
+.blog-container{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+
+.wishlist-section,
+.offer-banner{
+
+
+width:90%;
+
+
+}
+
+
+}

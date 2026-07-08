@@ -1,0 +1,224 @@
+
+.how-section{
+
+    padding:70px 8%;
+
+    text-align:center;
+
+    background:#f8f9fa;
+
+}
+
+
+.how-section h2,
+.review-section h2{
+
+    font-size:38px;
+
+    color:#333;
+
+}
+
+
+
+.section-text{
+
+    color:#777;
+
+    font-size:18px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+.steps-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.step-card{
+
+    background:white;
+
+    padding:30px 20px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.1);
+
+    transition:.3s;
+
+}
+
+
+
+.step-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.step-icon{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.step-card h3{
+
+    color:#e67e22;
+
+}
+
+
+
+.step-card p{
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+
+
+.review-section{
+
+    padding:70px 8%;
+
+    text-align:center;
+
+}
+
+
+.review-container{
+
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+
+
+}
+
+
+
+.review-card{
+
+
+    background:white;
+
+    padding:30px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.12);
+
+
+}
+
+
+
+.review-card img{
+
+
+    width:80px;
+
+    height:80px;
+
+
+    border-radius:50%;
+
+
+    object-fit:cover;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.review-card h3{
+
+    color:#333;
+
+}
+
+
+.stars{
+
+    color:#f5b041;
+
+    margin:10px;
+
+    font-size:20px;
+
+}
+
+
+.review-card p{
+
+
+    color:#666;
+
+    line-height:1.6;
+
+
+}
+
+
+@media(max-width:900px){
+
+
+.steps-container{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+
+.review-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
+
+
+@media(max-width:600px){
+
+
+.steps-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
